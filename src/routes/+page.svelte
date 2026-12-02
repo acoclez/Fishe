@@ -133,13 +133,13 @@
     padding: 16px 20px 24px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
   }
   .banner {
     display: flex;
     gap: 10px;
     align-items: center;
-    padding: 10px 14px;
+    padding: 10px 16px;
     border-radius: var(--radius);
     font-size: 13px;
   }

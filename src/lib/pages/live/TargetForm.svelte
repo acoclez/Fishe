@@ -176,19 +176,17 @@
     display: flex;
     align-items: flex-end;
     gap: 12px;
-    padding: 12px 14px;
+    padding: 12px 16px;
   }
   .field {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 4px;
     min-width: 0;
   }
   .field > span {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
   }
   .mode {
@@ -244,7 +242,7 @@
   }
   .seg {
     height: 38px;
-    padding: 3px;
+    padding: 4px;
     border-radius: var(--radius);
   }
   /* Repeats the shared `border: 0`: the generic `button` rule below would
@@ -278,7 +276,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 7px;
+    gap: 8px;
     transition: background 150ms, border-color 150ms, opacity 150ms;
   }
   .seg button {
@@ -292,10 +290,10 @@
   }
   .primary {
     min-width: 112px;
-    padding: 0 18px;
-    font-weight: 600;
+    padding: 0 20px;
+    font-weight: 500;
     background: var(--accent);
-    color: #04121a;
+    color: var(--on-accent);
   }
   .primary:not(:disabled):hover {
     background: var(--accent-strong);
@@ -316,11 +314,11 @@
   }
   .rec {
     min-width: 96px;
-    padding: 0 14px;
+    padding: 0 16px;
     background: var(--surface-2);
     border-color: var(--border-strong);
     color: var(--text-secondary);
-    font-weight: 600;
+    font-weight: 500;
   }
   .rec:disabled {
     opacity: 0.45;

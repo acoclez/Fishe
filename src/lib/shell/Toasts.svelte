@@ -42,7 +42,7 @@
     display: flex;
     gap: 10px;
     align-items: center;
-    padding: 10px 14px;
+    padding: 10px 16px;
     border-radius: var(--radius);
     font-size: 13px;
     pointer-events: auto;
@@ -85,7 +85,7 @@
     border: 1px solid var(--accent);
     color: var(--accent-strong);
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
   }
   .banner .open + button {
     margin-left: 0;

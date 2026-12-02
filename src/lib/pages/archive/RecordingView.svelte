@@ -79,7 +79,7 @@
         <span class="muted">
           {#if detail.summary.mode === "all"}All traffic{:else}{detail.summary.mode === "process" ? "Process" : "Host"} <span class="mono">{detail.summary.label}</span>{/if}
           · {dateFmt.format(new Date(detail.summary.startedAt))}
-          {#if detail.summary.status === "interrupted"}<span class="tag">interrupted</span>{/if}
+          {#if detail.summary.status === "interrupted"}<span class="tag">Interrupted</span>{/if}
         </span>
       </div>
     {/if}
@@ -202,20 +202,20 @@
 
 <style>
   .qrec {
-    padding: 16px 18px 8px;
+    padding: 16px 20px 8px;
   }
   .qstats {
     display: flex;
     flex-wrap: wrap;
     gap: 4px 16px;
-    font-size: 12.5px;
+    font-size: 13px;
     color: var(--text-secondary);
   }
   .qstats b {
     color: var(--text-primary);
   }
   .programs {
-    padding: 16px 18px 10px;
+    padding: 16px 20px 10px;
   }
   .programs table {
     width: 100%;
@@ -226,9 +226,7 @@
   .programs th {
     text-align: left;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
     padding: 6px 10px;
     border-bottom: 1px solid var(--border);
@@ -260,7 +258,7 @@
   .view {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
   }
   .bar {
     display: flex;
@@ -281,7 +279,7 @@
   }
   .title h2 {
     margin: 0;
-    font-size: 17px;
+    font-size: 18px;
   }
   .small {
     font-size: 11px;
@@ -290,9 +288,8 @@
     margin-left: 6px;
     padding: 0 6px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 600;
-    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
     border: 1px solid var(--level-busy);
     color: var(--level-busy);
   }
@@ -304,14 +301,14 @@
   .tiles {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 14px;
+    gap: 16px;
   }
   .tile-like {
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 6px;
-    padding: 14px 16px;
+    padding: 16px 16px;
     background: var(--surface-1);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
@@ -326,7 +323,7 @@
     color: var(--text-muted);
   }
   .chart-card {
-    padding: 16px 18px 8px;
+    padding: 16px 20px 8px;
   }
   .chart-head {
     display: flex;
@@ -348,17 +345,17 @@
     background: none;
     color: var(--accent-strong);
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
   }
   .lower {
     display: grid;
     grid-template-columns: minmax(280px, 1fr) 2.4fr;
-    gap: 14px;
+    gap: 16px;
     align-items: start;
   }
   .moments {
-    padding: 16px 18px;
+    padding: 16px 20px;
   }
   .moments ul {
     list-style: none;
@@ -372,7 +369,7 @@
     align-items: center;
     gap: 10px;
     width: 100%;
-    padding: 7px 6px;
+    padding: 8px 6px;
     border: 0;
     border-top: 1px solid var(--border);
     background: none;
@@ -384,7 +381,7 @@
     background: var(--surface-2);
   }
   .when {
-    font-weight: 600;
+    font-weight: 500;
   }
   @media (max-width: 1180px) {
     .tiles {

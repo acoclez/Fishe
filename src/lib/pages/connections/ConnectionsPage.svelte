@@ -54,7 +54,7 @@
   .view-switch {
     display: inline-flex;
     align-self: flex-start;
-    padding: 3px;
+    padding: 4px;
     margin-bottom: -6px;
     background: var(--surface-1);
     border: 1px solid var(--border);
@@ -66,7 +66,7 @@
     border-radius: 6px;
     background: none;
     color: var(--text-secondary);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
   }

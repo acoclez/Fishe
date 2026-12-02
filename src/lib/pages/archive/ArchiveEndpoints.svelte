@@ -98,7 +98,7 @@
     color: var(--text-muted);
   }
   .panel {
-    padding: 16px 18px 10px;
+    padding: 16px 20px 10px;
     min-width: 0;
   }
   header {
@@ -145,7 +145,7 @@
     padding: 4px 8px 6px;
   }
   td {
-    padding: 7px 8px;
+    padding: 8px 8px;
     border-top: 1px solid var(--border);
   }
   tbody tr {
@@ -162,7 +162,7 @@
     text-align: right;
   }
   .host {
-    font-weight: 600;
+    font-weight: 500;
     max-width: 320px;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -179,8 +179,8 @@
   .tag {
     padding: 0 6px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 600;
+    font-size: 11px;
+    font-weight: 500;
     line-height: 16px;
     border: 1px solid var(--border-strong);
     color: var(--text-secondary);
@@ -194,7 +194,7 @@
   .port {
     display: inline-block;
     margin-right: 4px;
-    padding: 0 5px;
+    padding: 0 4px;
     border-radius: 4px;
     background: var(--surface-3);
     font-size: 11px;

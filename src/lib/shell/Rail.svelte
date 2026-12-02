@@ -72,13 +72,13 @@
     align-items: stretch;
     padding: 12px 0 10px;
     border-right: 1px solid var(--border);
-    background: linear-gradient(180deg, #0f1317, var(--bg));
+    background: var(--bg);
   }
   .logo {
     display: flex;
     justify-content: center;
     height: 40px;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
   .items {
     position: relative;
@@ -102,8 +102,8 @@
     border: 0;
     background: none;
     color: var(--text-muted);
-    font-size: 10.5px;
-    font-weight: 600;
+    font-size: 11px;
+    font-weight: 500;
     letter-spacing: 0.01em;
     cursor: pointer;
     transition: color 120ms ease;

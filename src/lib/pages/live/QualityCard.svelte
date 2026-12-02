@@ -124,7 +124,7 @@
 
 <style>
   .qcard {
-    padding: 16px 18px 8px;
+    padding: 16px 20px 8px;
   }
   header {
     display: flex;
@@ -142,7 +142,7 @@
   .legend {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
     font-size: 12px;
     color: var(--text-secondary);
   }
@@ -163,14 +163,14 @@
   .ping-btn {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     height: 28px;
     padding: 0 12px;
     border-radius: 8px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text-secondary);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
   }
@@ -209,7 +209,7 @@
   .stats {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
+    gap: 16px;
   }
   .stat {
     display: flex;
@@ -219,17 +219,15 @@
   }
   .k {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
   }
   .v {
-    font-size: 22px;
-    font-weight: 600;
+    font-size: 24px;
+    font-weight: 500;
   }
   .sub {
-    font-size: 11.5px;
+    font-size: 12px;
     color: var(--text-muted);
     white-space: nowrap;
     overflow: hidden;
@@ -246,7 +244,7 @@
     padding: 8px 12px;
     border-radius: 8px;
     background: var(--accent-wash);
-    font-size: 12.5px;
+    font-size: 13px;
     color: var(--text-secondary);
   }
   .ping-row.stopped {
@@ -254,7 +252,7 @@
   }
   .ping-row b {
     color: var(--text-primary);
-    font-weight: 600;
+    font-weight: 500;
   }
   .hint {
     font-size: 12px;

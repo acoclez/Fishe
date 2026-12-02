@@ -179,7 +179,7 @@
 
 <style>
   .panel {
-    padding: 16px 18px 10px;
+    padding: 16px 20px 10px;
   }
   header {
     display: flex;
@@ -222,7 +222,7 @@
   }
   .empty {
     color: var(--text-muted);
-    margin: 14px 0 6px;
+    margin: 16px 0 6px;
     /* Same height as the table area, so the first rows don't push anything. */
     height: 414px;
   }
@@ -287,16 +287,14 @@
   th {
     text-align: left;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
     padding: 6px 10px;
     border-bottom: 1px solid var(--border);
     white-space: nowrap;
   }
   td {
-    padding: 7px 10px;
+    padding: 8px 10px;
     border-bottom: 1px solid var(--border);
     vertical-align: middle;
   }
@@ -329,7 +327,7 @@
     min-width: 0;
   }
   .pname {
-    font-weight: 600;
+    font-weight: 500;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -365,13 +363,13 @@
     text-align: right;
   }
   .act button {
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 7px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text-secondary);
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
     opacity: 0;
     transition: opacity 120ms, border-color 120ms;

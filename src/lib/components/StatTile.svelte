@@ -28,7 +28,7 @@
 
 <style>
   .tile {
-    padding: 14px 16px;
+    padding: 16px 16px;
     background: var(--surface-1);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
@@ -40,7 +40,7 @@
   .label {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     font-size: 12px;
     color: var(--text-secondary);
     white-space: nowrap;
@@ -56,12 +56,12 @@
   .value {
     margin-top: 6px;
     font-size: 24px;
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: -0.01em;
     white-space: nowrap;
   }
   .unit {
-    margin-left: 5px;
+    margin-left: 4px;
     font-size: 13px;
     font-weight: 500;
     color: var(--text-secondary);

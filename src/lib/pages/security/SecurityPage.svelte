@@ -160,7 +160,7 @@
                 <td class="r num">{formatCount(p.endpoints)}</td>
                 <td class="ell" title={p.countries.map((c) => `${c.name}: ${formatBytes(c.bytes)}, ${c.endpoints} endpoint${c.endpoints === 1 ? "" : "s"}`).join("\n")}>
                   {#if p.countries.length}
-                    <span class="mono">{names(p.countries, 4).join(" ")}</span>{#if p.countries.length > 4}<span class="muted">&nbsp;+{p.countries.length - 4}</span>{/if}
+                    <span class="more-row"><span class="mono">{names(p.countries, 4).join(" ")}</span>{#if p.countries.length > 4}<span class="muted more">&nbsp;+{p.countries.length - 4}</span>{/if}</span>
                   {:else if p.publicEndpoints === 0}
                     <span class="muted">local only</span>
                   {:else}
@@ -169,7 +169,7 @@
                 </td>
                 <td class="ell" title={p.owners.map((o) => `${o.name}: ${formatBytes(o.bytes)}`).join("\n")}>
                   {#if p.owners.length}
-                    {names(p.owners, 2).join(", ")}{#if p.ownerCount > 2}<span class="muted">&nbsp;+{p.ownerCount - 2}</span>{/if}
+                    <span class="more-row"><span>{names(p.owners, 2).join(", ")}</span>{#if p.ownerCount > 2}<span class="muted more">&nbsp;+{p.ownerCount - 2}</span>{/if}</span>
                   {:else}
                     <span class="muted">–</span>
                   {/if}
@@ -505,7 +505,7 @@
   .sec {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
   }
   .small {
     font-size: 11px;
@@ -515,6 +515,18 @@
     text-overflow: ellipsis;
     white-space: nowrap;
     min-width: 0;
+  }
+  /* Names shrink with an ellipsis; the "+N" count after them always stays visible. */
+  .more-row {
+    display: flex;
+    min-width: 0;
+  }
+  .more-row > :first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .more {
+    flex: none;
   }
   button.link {
     padding: 0;
@@ -587,7 +599,7 @@
 
   /* ── cards ── */
   .block {
-    padding: 14px 16px 12px;
+    padding: 16px 16px 12px;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -673,7 +685,7 @@
     justify-content: center;
     border-radius: 999px;
     font-size: 11px;
-    font-weight: 600;
+    font-weight: 500;
     border: 1px solid transparent;
   }
   .warning .sev {
@@ -700,7 +712,7 @@
   }
   .title {
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-primary);
   }
   .subjects {
@@ -724,7 +736,7 @@
   .detail {
     margin: 0 4px 12px 88px;
     max-width: 78ch;
-    font-size: 12.5px;
+    font-size: 13px;
     line-height: 1.5;
     color: var(--text-secondary);
   }
@@ -749,8 +761,6 @@
     text-align: left;
     font-size: 11px;
     font-weight: 500;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
     color: var(--text-muted);
     padding: 0 10px 6px;
     border-bottom: 1px solid var(--border);
@@ -772,7 +782,7 @@
   .strong {
     display: block;
     color: var(--text-primary);
-    font-weight: 600;
+    font-weight: 500;
   }
   .strong.unknown {
     font-style: italic;
@@ -901,7 +911,7 @@
   /* ── chips ── */
   .chips {
     display: flex;
-    gap: 5px;
+    gap: 4px;
     overflow: hidden;
     white-space: nowrap;
   }
@@ -911,7 +921,7 @@
     align-items: center;
     gap: 4px;
     height: 20px;
-    padding: 0 7px;
+    padding: 0 8px;
     border-radius: 6px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);

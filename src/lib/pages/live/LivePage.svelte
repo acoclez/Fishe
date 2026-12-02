@@ -47,7 +47,7 @@
   <ProcessInfo session={session.info} tick={s?.process ?? null} unattributed={s?.unattributed ?? 0} programCount={s?.programs?.total ?? 0} />
 {/if}
 
-{#if session.processMode && monitor.active}<FocusBar />{/if}
+{#if session.processMode && monitor.active}<FocusBar onLive />{/if}
 
 <div class="top">
   <section class="card gauge-card">
@@ -134,20 +134,20 @@
   .top {
     display: grid;
     grid-template-columns: minmax(320px, 400px) 1fr;
-    gap: 14px;
+    gap: 16px;
   }
   .gauge-card {
-    padding: 16px 18px 14px;
+    padding: 16px 20px 16px;
     display: flex;
     flex-direction: column;
     gap: 4px;
-    background: radial-gradient(120% 90% at 50% 0%, #15232c 0%, var(--surface-1) 60%);
+    background: var(--surface-1);
   }
   .tiles {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-auto-rows: 1fr;
-    gap: 14px;
+    gap: 16px;
   }
   .tiles :global(.tile) {
     display: flex;
@@ -160,7 +160,7 @@
     }
   }
   .chart-card {
-    padding: 16px 18px 8px;
+    padding: 16px 20px 8px;
   }
   .chart-head {
     display: flex;
@@ -173,7 +173,7 @@
   .legend {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
     font-size: 12px;
     color: var(--text-secondary);
   }
@@ -209,7 +209,7 @@
   .bottom {
     display: grid;
     grid-template-columns: minmax(300px, 1fr) 1.6fr;
-    gap: 14px;
+    gap: 16px;
   }
   @media (max-width: 980px) {
     .top,

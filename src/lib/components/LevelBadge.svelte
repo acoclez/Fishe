@@ -32,9 +32,9 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px 3px 8px;
+    padding: 4px 10px 4px 8px;
     border-radius: 999px;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-primary);
     background: color-mix(in srgb, var(--c) 18%, transparent);
     border: 1px solid color-mix(in srgb, var(--c) 55%, transparent);

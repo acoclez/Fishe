@@ -28,7 +28,7 @@
   }
   .empty h2 {
     margin: 0;
-    font-size: 15px;
+    font-size: 14px;
   }
   .empty p {
     margin: 0;
@@ -36,12 +36,12 @@
   }
   .empty button {
     margin-top: 6px;
-    padding: 6px 14px;
+    padding: 6px 16px;
     border-radius: 8px;
     border: 1px solid var(--accent);
     background: none;
     color: var(--accent-strong);
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
   }
 </style>

@@ -35,12 +35,12 @@
 
 <style>
   .panel {
-    padding: 16px 18px;
+    padding: 16px 20px;
     min-width: 0;
   }
   .empty {
     color: var(--text-muted);
-    margin: 14px 0 4px;
+    margin: 16px 0 4px;
   }
   table {
     width: 100%;
@@ -56,7 +56,7 @@
     padding: 4px 6px;
   }
   td {
-    padding: 5px 6px;
+    padding: 4px 6px;
     border-top: 1px solid var(--border);
   }
   .r {

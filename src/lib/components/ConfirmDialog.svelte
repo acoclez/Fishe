@@ -54,7 +54,7 @@
     background: rgba(5, 8, 10, 0.7);
   }
   .box {
-    padding: 20px 22px 18px;
+    padding: 20px 24px 20px;
   }
   h2 {
     margin: 0 0 10px;
@@ -69,7 +69,7 @@
     display: flex;
     justify-content: flex-end;
     gap: 10px;
-    margin-top: 18px;
+    margin-top: 20px;
   }
   button {
     height: 34px;
@@ -78,12 +78,12 @@
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
     cursor: pointer;
-    font-weight: 600;
+    font-weight: 500;
   }
   .ok {
     background: var(--accent);
     border-color: var(--accent);
-    color: #04121a;
+    color: var(--on-accent);
   }
   .ok.danger {
     background: var(--danger);

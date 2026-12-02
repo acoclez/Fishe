@@ -26,6 +26,8 @@
   --accent-deep: #0f6f9a;
   --accent-wash: rgba(31, 155, 209, 0.14);
   --accent-glow: rgba(31, 155, 209, 0.35);
+  /* text on an accent fill */
+  --on-accent: #04121a;
 
   /* data series */
   --series-in: #1f9bd1;
@@ -92,10 +94,8 @@ select {
 
 .card-title {
   margin: 0;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
@@ -123,8 +123,8 @@ select {
 }
 .seg button.on {
   background: var(--accent);
-  color: #04121a;
-  font-weight: 600;
+  color: var(--on-accent);
+  font-weight: 500;
 }
 
 /* Inline spinner; takes the text colour. Components set its size. */

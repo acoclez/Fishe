@@ -190,7 +190,7 @@
   }
   .tick-label {
     fill: var(--text-muted);
-    font-size: 10px;
+    font-size: 11px;
   }
   .needle path {
     fill: var(--c);
@@ -203,7 +203,7 @@
   .value-text {
     fill: var(--text-primary);
     font-size: 38px;
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: -0.02em;
   }
   .unit-text {
@@ -220,15 +220,15 @@
     min-height: 28px;
   }
   .ratio {
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 500;
   }
   .muted {
     font-weight: 400;
   }
   .legend {
     display: flex;
-    gap: 14px;
+    gap: 16px;
     font-size: 11px;
     color: var(--text-muted);
   }
@@ -237,7 +237,7 @@
     width: 12px;
     height: 4px;
     border-radius: 2px;
-    margin-right: 5px;
+    margin-right: 4px;
     vertical-align: middle;
   }
   .legend i.notch {

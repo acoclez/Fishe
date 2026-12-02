@@ -487,8 +487,8 @@
   button.primary {
     background: var(--accent);
     border-color: var(--accent);
-    color: #04121a;
-    font-weight: 600;
+    color: var(--on-accent);
+    font-weight: 500;
   }
   button:disabled {
     opacity: 0.45;
@@ -515,7 +515,7 @@
   .find {
     height: 28px;
     width: 170px;
-    padding: 0 9px;
+    padding: 0 8px;
     border-radius: 7px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
@@ -557,7 +557,7 @@
     left: 50%;
     top: 12px;
     transform: translateX(-50%);
-    padding: 5px 12px;
+    padding: 4px 12px;
     border-radius: 999px;
     background: var(--surface-3);
     border: 1px solid var(--border-strong);
@@ -633,7 +633,7 @@
   }
   .edge-label {
     fill: var(--text-muted);
-    font-size: 10px;
+    font-size: 11px;
     paint-order: stroke;
     stroke: var(--bg);
     stroke-width: 3px;
@@ -700,7 +700,7 @@
   }
   .label {
     fill: var(--text-secondary);
-    font-size: 10.5px;
+    font-size: 11px;
     pointer-events: none;
     /* A halo of the map's background: an edge passing behind a label is
        interrupted instead of striking through it. */
@@ -712,19 +712,19 @@
   .label.strong {
     fill: var(--text-primary);
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
   }
   .label.tiny,
   .label .tail {
     fill: var(--text-muted);
-    font-size: 10px;
+    font-size: 11px;
   }
   .tip {
     position: absolute;
     z-index: 5;
     min-width: 200px;
     max-width: 300px;
-    padding: 9px 11px;
+    padding: 8px 12px;
     background: var(--surface-2);
     border: 1px solid var(--border-strong);
     border-radius: var(--radius);
@@ -737,7 +737,7 @@
     gap: 2px;
   }
   .tip .small {
-    font-size: 10.5px;
+    font-size: 11px;
     word-break: break-all;
   }
   .tip b {
@@ -750,7 +750,7 @@
   .legend {
     display: flex;
     flex-wrap: wrap;
-    gap: 14px;
+    gap: 16px;
     font-size: 11px;
     color: var(--text-muted);
   }
@@ -759,7 +759,7 @@
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    margin-right: 5px;
+    margin-right: 4px;
     vertical-align: -1px;
   }
   .sw.self {
@@ -792,7 +792,7 @@
     width: 18px;
     height: 0;
     border-top: 2px solid var(--accent);
-    margin-right: 5px;
+    margin-right: 4px;
     vertical-align: 3px;
   }
   .ln.dash {

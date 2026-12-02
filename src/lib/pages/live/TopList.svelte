@@ -64,7 +64,7 @@
 
 <style>
   .top {
-    padding: 14px 16px 10px;
+    padding: 16px 16px 10px;
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -79,7 +79,7 @@
     border: 0;
     background: none;
     color: var(--accent-strong);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
     padding: 2px 0;
@@ -125,7 +125,7 @@
   .name small {
     margin-left: 8px;
     color: var(--text-muted);
-    font-size: 11.5px;
+    font-size: 12px;
   }
   .lvl {
     width: 8px;

@@ -36,7 +36,7 @@
 
 <style>
   .panel {
-    padding: 16px 18px;
+    padding: 16px 20px;
   }
   ul {
     list-style: none;
@@ -72,7 +72,7 @@
   }
   .pct {
     text-align: right;
-    font-weight: 600;
+    font-weight: 500;
   }
   .bytes {
     text-align: right;

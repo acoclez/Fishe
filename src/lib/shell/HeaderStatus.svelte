@@ -90,12 +90,12 @@
     height: 56px;
     padding: 0 20px;
     border-bottom: 1px solid var(--border);
-    background: linear-gradient(180deg, #0f1317, var(--bg));
+    background: var(--bg);
   }
   .page-title {
     margin: 0;
-    font-size: 17px;
-    font-weight: 700;
+    font-size: 18px;
+    font-weight: 500;
     letter-spacing: 0.01em;
   }
   .status {
@@ -120,7 +120,7 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--accent-strong);
   }
   .live i {
@@ -140,7 +140,7 @@
     color: var(--text-primary);
   }
   .chip {
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     font-size: 12px;
     background: var(--accent-wash);
@@ -150,19 +150,19 @@
     border: 1px solid color-mix(in srgb, var(--level-busy) 55%, transparent);
     background: color-mix(in srgb, var(--level-busy) 12%, transparent);
     color: var(--level-busy);
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
   }
   .agent-chip {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text-secondary);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
   }
@@ -188,12 +188,12 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     border: 1px solid var(--accent);
     background: var(--accent-wash);
     color: var(--text-primary);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
   }
@@ -210,12 +210,12 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     border: 1px solid var(--danger);
     background: var(--danger-wash);
     color: var(--text-primary);
-    font-weight: 700;
+    font-weight: 500;
     font-size: 12px;
     cursor: pointer;
   }

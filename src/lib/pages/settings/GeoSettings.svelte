@@ -144,8 +144,8 @@
   .tag {
     padding: 0 6px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 700;
+    font-size: 11px;
+    font-weight: 500;
     border: 1px solid var(--accent);
     color: var(--accent-strong);
   }
@@ -162,12 +162,12 @@
     background: var(--surface-2);
     cursor: pointer;
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
   }
   button.primary {
     background: var(--accent);
     border-color: var(--accent);
-    color: #04121a;
+    color: var(--on-accent);
   }
   button:disabled {
     opacity: 0.5;
@@ -225,7 +225,7 @@
   .check small {
     display: block;
     color: var(--text-muted);
-    font-size: 11.5px;
+    font-size: 12px;
   }
   .error {
     margin: 0;

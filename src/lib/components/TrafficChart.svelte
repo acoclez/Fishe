@@ -239,8 +239,7 @@
     font-size: 11px;
   }
   .axis.unit {
-    font-size: 10px;
-    letter-spacing: 0.04em;
+    font-size: 11px;
   }
   .area {
     opacity: 0.28;
@@ -305,7 +304,7 @@
   .row b {
     margin-left: auto;
     color: var(--text-primary);
-    font-weight: 600;
+    font-weight: 500;
   }
   .row i {
     width: 10px;

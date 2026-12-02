@@ -273,14 +273,14 @@
     align-items: baseline;
     gap: 10px;
     min-width: 0;
-    padding: 7px 8px;
+    padding: 8px 8px;
     border: 0;
     background: none;
     text-align: left;
     cursor: pointer;
   }
   .name {
-    font-weight: 600;
+    font-weight: 500;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -352,7 +352,7 @@
     padding: 0;
     color: var(--accent-strong);
     cursor: pointer;
-    font-weight: 600;
+    font-weight: 500;
   }
   .hint {
     padding: 8px 8px 2px;

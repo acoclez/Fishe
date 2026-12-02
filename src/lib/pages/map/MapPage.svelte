@@ -33,7 +33,7 @@
 
 <style>
   .map-card {
-    padding: 16px 18px 12px;
+    padding: 16px 20px 12px;
     display: flex;
     flex-direction: column;
     gap: 10px;

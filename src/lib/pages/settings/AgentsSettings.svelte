@@ -222,7 +222,7 @@
   }
   .small {
     margin: 0;
-    font-size: 11.5px;
+    font-size: 12px;
     line-height: 1.4;
   }
   .pill {
@@ -230,12 +230,12 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     border: 1px solid var(--border-strong);
     color: var(--text-muted);
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
     white-space: nowrap;
   }
   .pill.on {
@@ -256,8 +256,8 @@
   .switch {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-    font-weight: 600;
+    gap: 8px;
+    font-weight: 500;
     cursor: pointer;
     align-self: flex-start;
   }
@@ -269,13 +269,13 @@
   .cols {
     display: grid;
     grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr);
-    gap: 14px;
+    gap: 16px;
     align-items: start;
   }
   .box {
     margin: 0;
     min-width: 0;
-    padding: 10px 14px 12px;
+    padding: 10px 16px 12px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
     display: flex;
@@ -288,16 +288,14 @@
   legend {
     padding: 0 6px;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
   }
   .level {
     display: flex;
     gap: 10px;
     align-items: flex-start;
-    padding: 7px 9px;
+    padding: 8px 8px;
     border-radius: 8px;
     border: 1px solid transparent;
     cursor: pointer;
@@ -321,7 +319,7 @@
   }
   .lv small {
     color: var(--text-muted);
-    font-size: 11.5px;
+    font-size: 12px;
   }
   .kv {
     display: grid;
@@ -354,7 +352,7 @@
   }
   .token {
     min-width: 0;
-    padding: 5px 9px;
+    padding: 4px 8px;
     border-radius: 7px;
     background: var(--surface-2);
     border: 1px solid var(--border);
@@ -416,11 +414,11 @@
   }
   .alt button {
     height: 24px;
-    font-size: 11.5px;
+    font-size: 12px;
   }
   pre {
     margin: 0;
-    padding: 9px 11px;
+    padding: 8px 12px;
     border-radius: 8px;
     background: var(--bg);
     border: 1px solid var(--border);
@@ -434,9 +432,7 @@
   .log h3 {
     margin: 0;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
   }
   .log-head {
@@ -465,7 +461,7 @@
     table-layout: fixed;
   }
   td {
-    padding: 5px 9px;
+    padding: 4px 8px;
     border-bottom: 1px solid var(--border);
     white-space: nowrap;
     overflow: hidden;

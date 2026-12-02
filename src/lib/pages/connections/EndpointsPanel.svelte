@@ -193,7 +193,7 @@
               <td class="ep">
                 <div class="name">
                   {#if r.name}<span class="host">{r.name}</span>{:else}<span class="host mono">{r.ip}</span>{/if}
-                  {#if isNew}<span class="tag new">NEW</span>{/if}
+                  {#if isNew}<span class="tag new">New</span>{/if}
                 </div>
                 <div class="meta">
                   {#if r.name}<span class="mono ip">{r.ip}</span>{/if}
@@ -381,9 +381,9 @@
     border-radius: 4px;
     background: var(--accent-wash);
     color: var(--accent-strong);
-    font-size: 10px;
+    font-size: 11px;
     font-style: normal;
-    font-weight: 700;
+    font-weight: 500;
   }
   .ptag.off {
     background: var(--surface-3);
@@ -408,7 +408,7 @@
     border-radius: 5px;
     background: var(--surface-3);
     color: var(--text-secondary);
-    font-size: 11.5px;
+    font-size: 12px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -427,13 +427,13 @@
     align-items: center;
     gap: 4px;
     margin-left: 6px;
-    padding: 1px 4px 1px 9px;
+    padding: 1px 4px 1px 8px;
     border-radius: 999px;
     background: var(--accent-wash);
     color: var(--accent-strong);
     text-transform: none;
     letter-spacing: 0;
-    font-weight: 600;
+    font-weight: 500;
   }
   .chip-filter button {
     border: 0;
@@ -450,7 +450,7 @@
     color: var(--text-muted);
   }
   .panel {
-    padding: 16px 18px 10px;
+    padding: 16px 20px 10px;
     /* Fills what is left of the page (see ConnectionsPage): its height follows
        the window, never the rows. */
     display: flex;
@@ -529,7 +529,7 @@
     padding: 4px 8px 6px;
   }
   td {
-    padding: 7px 8px;
+    padding: 8px 8px;
     border-top: 1px solid var(--border);
     vertical-align: middle;
   }
@@ -561,7 +561,7 @@
     min-width: 0;
   }
   .host {
-    font-weight: 600;
+    font-weight: 500;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -584,9 +584,8 @@
     flex: none;
     padding: 0 6px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.03em;
+    font-size: 11px;
+    font-weight: 500;
     line-height: 16px;
     border: 1px solid var(--border-strong);
     color: var(--text-secondary);
@@ -640,7 +639,7 @@
   .port {
     display: inline-block;
     margin-right: 4px;
-    padding: 0 5px;
+    padding: 0 4px;
     border-radius: 4px;
     background: var(--surface-3);
     font-size: 11px;

@@ -96,7 +96,7 @@
     display: flex;
     align-items: center;
     gap: 28px;
-    padding: 12px 18px;
+    padding: 12px 20px;
     flex-wrap: wrap;
   }
   .who {
@@ -120,7 +120,7 @@
     min-width: 0;
   }
   .col b {
-    font-size: 15px;
+    font-size: 14px;
   }
   .path {
     color: var(--text-muted);
@@ -136,14 +136,12 @@
   }
   .k {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
   }
   .v {
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 500;
     /* Counts change every tick: reserve their width so the strip stays put. */
     min-width: 5ch;
     font-variant-numeric: tabular-nums;

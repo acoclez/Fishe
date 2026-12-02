@@ -134,7 +134,7 @@
   .settings {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
-    gap: 18px;
+    gap: 20px;
     align-items: start;
   }
   .index {
@@ -148,7 +148,7 @@
     display: flex;
     flex-direction: column;
     gap: 2px;
-    padding: 9px 12px;
+    padding: 8px 12px;
     border: 1px solid transparent;
     border-radius: var(--radius);
     background: none;
@@ -158,7 +158,7 @@
   }
   .index button small {
     color: var(--text-muted);
-    font-size: 11.5px;
+    font-size: 12px;
   }
   .index button:hover {
     background: var(--surface-1);
@@ -171,13 +171,13 @@
   .sections {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     min-width: 0;
     /* Lets the last section scroll to the top of the page. */
     padding-bottom: 40vh;
   }
   .sections > section {
-    padding: 16px 18px;
+    padding: 16px 20px;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -203,7 +203,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 3px;
+    gap: 4px;
     padding: 10px 12px;
     text-align: left;
     background: var(--surface-2);
@@ -213,14 +213,14 @@
   }
   .presets button small {
     color: var(--text-muted);
-    font-size: 11.5px;
+    font-size: 12px;
   }
   .presets button.on {
     border-color: var(--accent);
     background: var(--accent-wash);
   }
   .seg {
-    padding: 3px;
+    padding: 4px;
     border-radius: var(--radius);
   }
   .seg button {
@@ -258,7 +258,7 @@
     color: var(--accent-strong);
     cursor: pointer;
     padding: 0;
-    font-weight: 600;
+    font-weight: 500;
   }
   @media (max-width: 900px) {
     .settings {

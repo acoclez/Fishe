@@ -75,9 +75,9 @@
   .missing {
     display: flex;
     gap: 20px;
-    padding: 20px 22px;
+    padding: 20px 24px;
     border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-    background: linear-gradient(180deg, var(--accent-wash), transparent 70%), var(--surface-1);
+    background: var(--surface-1);
   }
   .icon {
     flex: none;
@@ -99,7 +99,7 @@
   h2 {
     margin: 0;
     font-size: 16px;
-    font-weight: 700;
+    font-weight: 500;
   }
   p {
     margin: 0;
@@ -138,19 +138,19 @@
     align-items: center;
     gap: 6px;
     height: 32px;
-    padding: 0 14px;
+    padding: 0 16px;
     border-radius: 8px;
     border: 1px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text-primary);
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
   }
   button.primary {
     background: var(--accent);
     border-color: var(--accent);
-    color: #04121a;
+    color: var(--on-accent);
   }
   button:disabled {
     opacity: 0.6;

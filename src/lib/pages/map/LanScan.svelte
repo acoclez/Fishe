@@ -264,8 +264,8 @@
   button.primary {
     background: var(--accent);
     border-color: var(--accent);
-    color: #04121a;
-    font-weight: 600;
+    color: var(--on-accent);
+    font-weight: 500;
   }
   button:disabled {
     opacity: 0.55;
@@ -329,7 +329,7 @@
     flex-direction: column;
     align-items: center;
     gap: 6px;
-    padding: 30px 20px;
+    padding: 32px 20px;
     color: var(--text-muted);
     text-align: center;
   }
@@ -354,7 +354,7 @@
   .net h3 {
     margin: 4px 0 0;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-primary);
   }
   .net h3 .muted {
@@ -371,8 +371,6 @@
     font-weight: 500;
     color: var(--text-muted);
     font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
     padding: 0 10px 6px;
     border-bottom: 1px solid var(--border);
   }
@@ -389,7 +387,7 @@
     width: 32%;
   }
   td {
-    padding: 7px 10px;
+    padding: 8px 10px;
     border-bottom: 1px solid var(--border);
     vertical-align: middle;
     white-space: nowrap;
@@ -432,7 +430,7 @@
     opacity: 0.8;
   }
   .badge {
-    font-size: 10px;
+    font-size: 11px;
     padding: 1px 6px;
     border-radius: 999px;
     background: var(--surface-3);
@@ -465,7 +463,7 @@
   }
   .chip {
     font-size: 11px;
-    padding: 1px 7px;
+    padding: 1px 8px;
     border-radius: 5px;
     background: var(--accent-deep);
     border: 1px solid var(--border-strong);
@@ -530,14 +528,14 @@
   }
   .lbl.strong {
     fill: var(--text-primary);
-    font-weight: 600;
+    font-weight: 500;
   }
   .tip {
     position: absolute;
     left: 12px;
     bottom: 12px;
     max-width: 320px;
-    padding: 8px 11px;
+    padding: 8px 12px;
     background: var(--surface-2);
     border: 1px solid var(--border-strong);
     border-radius: var(--radius);

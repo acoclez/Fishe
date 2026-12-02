@@ -21,16 +21,15 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    max-width: 220px;
+    max-width: min(220px, 100%);
     min-width: 0;
   }
   .cc {
     flex: none;
-    padding: 0 5px;
+    padding: 0 4px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
+    font-size: 11px;
+    font-weight: 500;
     line-height: 16px;
     background: var(--surface-3);
     color: var(--text-primary);
@@ -44,7 +43,7 @@
   }
   .src {
     flex: none;
-    font-size: 10px;
+    font-size: 11px;
     color: var(--text-muted);
   }
   .none {

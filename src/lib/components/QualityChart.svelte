@@ -167,7 +167,7 @@
     position: absolute;
     top: 4px;
     transform: translateX(10px);
-    padding: 5px 9px;
+    padding: 4px 8px;
     border-radius: 7px;
     background: var(--surface-3);
     border: 1px solid var(--border-strong);

@@ -185,7 +185,7 @@
 
 <style>
   .panel {
-    padding: 16px 18px 10px;
+    padding: 16px 20px 10px;
     /* Fills what is left of the page, like the endpoints table. */
     display: flex;
     flex-direction: column;
@@ -231,7 +231,7 @@
     background: var(--surface-2);
     color: var(--text-secondary);
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
   }
   .btn:hover {
@@ -261,7 +261,8 @@
   }
   table {
     table-layout: fixed;
-    min-width: 980px;
+    /* Fixed columns are 916px; this leaves Remote name at least 144px. */
+    min-width: 1060px;
   }
   .c-time {
     width: 104px;
@@ -270,7 +271,7 @@
     width: 28px;
   }
   .c-addr {
-    width: 250px;
+    width: 190px;
   }
   .c-proto {
     width: 120px;
@@ -292,7 +293,7 @@
     flex: 1 1 480px;
     min-height: 480px;
     overflow-y: auto;
-    overflow-x: hidden;
+    overflow-x: auto;
     margin-top: 10px;
   }
   table {
@@ -306,16 +307,14 @@
     background: var(--surface-1);
     text-align: left;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 500;
     color: var(--text-muted);
     padding: 6px 8px;
     border-bottom: 1px solid var(--border);
     white-space: nowrap;
   }
   td {
-    padding: 3px 8px;
+    padding: 4px 8px;
     border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
     white-space: nowrap;
   }
@@ -330,7 +329,7 @@
   }
   .dir {
     color: var(--series-out);
-    font-weight: 700;
+    font-weight: 500;
     text-align: center;
     width: 1%;
   }
@@ -344,15 +343,15 @@
     vertical-align: bottom;
   }
   .addr {
-    max-width: 230px;
+    max-width: 172px;
   }
   .proto {
     display: inline-block;
     min-width: 34px;
-    padding: 0 5px;
+    padding: 0 4px;
     border-radius: 4px;
-    font-size: 10.5px;
-    font-weight: 700;
+    font-size: 11px;
+    font-weight: 500;
     text-align: center;
     background: var(--surface-3);
     color: var(--text-secondary);
@@ -374,7 +373,7 @@
     color: var(--text-muted);
   }
   .name {
-    max-width: 220px;
+    max-width: 100%;
   }
   .foot {
     margin: 8px 0 0;

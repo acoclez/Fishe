@@ -154,7 +154,7 @@
                   <button type="button" class="link" onclick={() => (openId = r.id)} title="Open">{r.name}</button>
                   <button type="button" class="ghost" onclick={() => startRename(r)} aria-label="Rename {r.name}" title="Rename">✎</button>
                 {/if}
-                {#if r.status !== "complete"}<span class="tag" class:live={r.status === "recording"}>{r.status}</span>{/if}
+                {#if r.status !== "complete"}<span class="tag" class:live={r.status === "recording"}>{r.status === "recording" ? "Recording" : "Interrupted"}</span>{/if}
               </td>
               <td>{#if r.mode === "all"}<span class="mode">All traffic</span>{:else}<span class="mode">{r.mode === "process" ? "Process" : "Host"}</span> <span class="mono">{r.label}</span>{/if}</td>
               <td class="muted">{dateFmt.format(new Date(r.startedAt))}</td>
@@ -206,7 +206,7 @@
 
 <style>
   .panel {
-    padding: 16px 18px;
+    padding: 16px 20px;
   }
   header {
     display: flex;
@@ -302,7 +302,7 @@
     border: 0;
     background: none;
     padding: 0;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-primary);
     text-align: left;
   }
@@ -331,9 +331,8 @@
     margin-left: 6px;
     padding: 0 6px;
     border-radius: 4px;
-    font-size: 10px;
-    font-weight: 600;
-    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
     border: 1px solid var(--level-busy);
     color: var(--level-busy);
   }
@@ -393,7 +392,7 @@
     border: 0;
     background: none;
     text-align: left;
-    padding: 7px 10px;
+    padding: 8px 10px;
     border-radius: 6px;
     font-size: 12px;
   }
