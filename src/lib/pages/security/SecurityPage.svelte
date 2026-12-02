@@ -546,8 +546,9 @@
   .summary {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 12px 16px;
+    gap: 8px;
+    /* Even inset so the tallies sit concentric in the card corner (14 − 8 = 6). */
+    padding: 8px;
   }
   .tally {
     flex: none;
@@ -558,8 +559,7 @@
     justify-content: center;
     padding: 0 12px;
     border: 1px solid var(--border);
-    border-left-width: 3px;
-    border-radius: var(--radius);
+    border-radius: var(--radius-sm);
     background: var(--surface-2);
   }
   .tally b {
@@ -570,17 +570,14 @@
     font-size: 11px;
     color: var(--text-secondary);
   }
-  .tally.warning {
-    border-left-color: var(--danger);
+  .tally.warning b {
+    color: var(--danger);
   }
-  .tally.notice {
-    border-left-color: var(--level-busy);
+  .tally.notice b {
+    color: var(--level-busy);
   }
-  .tally.info {
-    border-left-color: var(--accent);
-  }
-  .tally.zero {
-    border-left-color: var(--border-strong);
+  .tally.info b {
+    color: var(--accent-strong);
   }
   .tally.zero b {
     color: var(--text-muted);
@@ -588,7 +585,7 @@
   .state {
     flex: 1;
     min-width: 0;
-    margin: 0 0 0 8px;
+    margin: 0 8px;
     font-size: 13px;
     line-height: 1.45;
     color: var(--text-secondary);

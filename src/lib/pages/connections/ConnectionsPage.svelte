@@ -58,12 +58,12 @@
     margin-bottom: -6px;
     background: var(--surface-1);
     border: 1px solid var(--border);
-    border-radius: 9px;
+    border-radius: var(--radius);
   }
   .view-switch button {
     padding: 4px 16px;
     border: 0;
-    border-radius: 6px;
+    border-radius: 5px; /* concentric: 10px outer − 4px padding − 1px border */
     background: none;
     color: var(--text-secondary);
     font-weight: 500;

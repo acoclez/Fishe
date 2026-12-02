@@ -217,7 +217,7 @@
   }
   .seg button {
     padding: 4px 10px;
-    border-radius: 6px;
+    border-radius: 5px; /* concentric: 8px outer − 2px padding − 1px border */
     font-size: 12px;
   }
   .empty {

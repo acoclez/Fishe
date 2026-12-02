@@ -225,7 +225,7 @@
   }
   .seg button {
     padding: 6px 12px;
-    border-radius: 7px;
+    border-radius: 5px; /* concentric: 10px outer − 4px padding − 1px border */
   }
   .check {
     display: inline-flex;
